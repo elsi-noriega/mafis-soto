@@ -31,6 +31,7 @@ def get_activos(): # error
     conn.close()
     return jsonify(rows)
 
+
 """---------------------------------------"""
 
 """ crear activos con metodos POST """
@@ -45,6 +46,34 @@ def crear_activo(): # define la funcion de python que se ejecuta cuando se acced
         conn.commit() #permite guardar los cambios de manera permanente
     conn.close() # cierra las conexiones a la base de datos
     return jsonify({'msg':'creado'}), 201 
+
+@app.route('activos/<int:id>', methods=['PUT'])
+def actualizar_activos(id):
+    data = request.get_json()
+    conn = get_connection()  
+    with conn.cursor() as cursor:
+        sql = "UPDATE activos SET nombreActivos=%s, ubicacion=%s, estado=%s, WHERE id=%s"
+        filas = cursor.execute(sql, (data['nombreActivo'], data['ubicacion'], data['estado'], id))
+        conn.commit()
+    conn.close()
+    if filas == 0:
+        return jsonify({'error': 'No encontrado'}), 404
+    return jsonify({'mgs': 'Actualizado'})
+
+# ELIMINAR ACTIVOS
+
+@app.route('activos/<int:id>', methods=['DELETE'])
+def borrar_activos(id):
+    data = request.get_json()
+    conn = get_connection()  
+    with conn.cursor() as cursor:
+        filas = cursor.execute("DELETE FROM activos WHERE id=%s", (id))
+        conn.commit()
+    conn.close()
+    if filas == 0:
+        return jsonify({'error': 'No encontrado'}), 404
+    return jsonify({'mgs': 'Borrado'})
+
     
 if __name__ == "__main__":
     app.run(debug=True)

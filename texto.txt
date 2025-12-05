@@ -15,3 +15,15 @@
 2. El ciclo de vida profecional (the workflow)
 3. Cada que vayas a hacer algo(arreglar un bug, cea un boton, cambia un color, sigue estos 5 pasos)
 - paso sincronizar(Start fresh) antes de empezar, asegurate de estar en main y tener lo ultimo
+
+git checkout main
+git pull origin main
+
+- crear una rama (Branching)
+crear una copia temporal del codigo para trabajar seguro. Si rompes algo no va a pasar nada 
+
+Nomenclatura profecional
+
+feature/nombre-nueva-funcionalidad(para cosas nuevas)
+fix/nombre-del-error(para arreglar bugs o fallos, o para reparar algo, un daño)
+refactor/nombre/del/cambio(limpieza de codigo)
