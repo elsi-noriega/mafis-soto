@@ -1,122 +1,122 @@
-export let baseDatos = [
+export let base_Datos = [
     {
         id: 1,
-        nombreActivo: 'aire acondicionado',
-        ubicacion: 'Recepcion',
-        Estado: 'Activo'
+        nombreActivo: 'Aire Acondicionado',
+        ubicación: 'Recepción',
+        estado: 'Activo'
     },
     {
         id: 2,
-        nombreActivo: 'televisor 55"',
-        ubicacion: 'Sala de reuniones',
-        Estado: 'Activo'
+        nombreActivo: 'Televisor Samsung 55"',
+        ubicación: 'Sala de Juntas',
+        estado: 'Activo'
     },
     {
         id: 3,
-        nombreActivo: 'computador portátil',
-        ubicacion: 'Oficina 1',
-        Estado: 'Activo'
+        nombreActivo: 'Computador Portátil Dell',
+        ubicación: 'Oficina Administración',
+        estado: 'Activo'
     },
     {
         id: 4,
-        nombreActivo: 'celular corporativo',
-        ubicacion: 'Oficina 2',
-        Estado: 'Activo'
+        nombreActivo: 'Impresora HP LaserJet',
+        ubicación: 'Área Contable',
+        estado: 'En mantenimiento'
     },
     {
         id: 5,
-        nombreActivo: 'impresora láser',
-        ubicacion: 'Recepcion',
-        Estado: 'Activo'
+        nombreActivo: 'Router Cisco',
+        ubicación: 'Cuarto de Servidores',
+        estado: 'Activo'
     },
     {
         id: 6,
-        nombreActivo: 'router wifi',
-        ubicacion: 'Cuarto de servidores',
-        Estado: 'Activo'
+        nombreActivo: 'Monitor LG 24"',
+        ubicación: 'Oficina Recursos Humanos',
+        estado: 'Activo'
     },
     {
         id: 7,
-        nombreActivo: 'switch de red',
-        ubicacion: 'Cuarto de servidores',
-        Estado: 'Activo'
+        nombreActivo: 'Teléfono IP Panasonic',
+        ubicación: 'Recepción',
+        estado: 'Activo'
     },
     {
         id: 8,
-        nombreActivo: 'proyector',
-        ubicacion: 'Sala de reuniones',
-        Estado: 'En mantenimiento'
+        nombreActivo: 'Proyector Epson',
+        ubicación: 'Sala de Juntas',
+        estado: 'En préstamo'
     },
     {
         id: 9,
-        nombreActivo: 'computador de escritorio',
-        ubicacion: 'Oficina 3',
-        Estado: 'Activo'
+        nombreActivo: 'Computador de Escritorio Lenovo',
+        ubicación: 'Área de Ventas',
+        estado: 'Activo'
     },
     {
         id: 10,
-        nombreActivo: 'tablet',
-        ubicacion: 'Oficina 4',
-        Estado: 'Activo'
+        nombreActivo: 'Tablet Samsung Galaxy',
+        ubicación: 'Gerencia',
+        estado: 'Activo'
     },
     {
         id: 11,
-        nombreActivo: 'cámara de seguridad',
-        ubicacion: 'Entrada principal',
-        Estado: 'Activo'
+        nombreActivo: 'Cámara de Seguridad Dahua',
+        ubicación: 'Entrada Principal',
+        estado: 'Activo'
     },
     {
         id: 12,
-        nombreActivo: 'cámara de seguridad',
-        ubicacion: 'Bodega',
-        Estado: 'Activo'
+        nombreActivo: 'Cámara de Seguridad Hikvision',
+        ubicación: 'Parqueadero',
+        estado: 'Activo'
     },
     {
         id: 13,
-        nombreActivo: 'servidor NAS',
-        ubicacion: 'Cuarto de servidores',
-        Estado: 'Activo'
+        nombreActivo: 'Servidor Dell PowerEdge',
+        ubicación: 'Cuarto de Servidores',
+        estado: 'Activo'
     },
     {
         id: 14,
-        nombreActivo: 'UPS',
-        ubicacion: 'Cuarto de servidores',
-        Estado: 'Activo'
+        nombreActivo: 'UPS APC 1500VA',
+        ubicación: 'Cuarto de Servidores',
+        estado: 'Activo'
     },
     {
         id: 15,
-        nombreActivo: 'monitor 27"',
-        ubicacion: 'Oficina 1',
-        Estado: 'Activo'
+        nombreActivo: 'Silla Ergonómica',
+        ubicación: 'Oficina Administración',
+        estado: 'Activo'
     },
     {
         id: 16,
-        nombreActivo: 'teclado mecánico',
-        ubicacion: 'Oficina 3',
-        Estado: 'Activo'
+        nombreActivo: 'Celular iPhone 12',
+        ubicación: 'Gerencia',
+        estado: 'En uso'
     },
     {
         id: 17,
-        nombreActivo: 'mouse inalámbrico',
-        ubicacion: 'Oficina 3',
-        Estado: 'Activo'
+        nombreActivo: 'Celular Xiaomi Redmi Note',
+        ubicación: 'Área Comercial',
+        estado: 'En uso'
     },
     {
         id: 18,
-        nombreActivo: 'silla ergonómica',
-        ubicacion: 'Oficina 2',
-        Estado: 'Activo'
+        nombreActivo: 'Switch de Red TP-Link',
+        ubicación: 'Cuarto de Servidores',
+        estado: 'Activo'
     },
     {
         id: 19,
-        nombreActivo: 'aire acondicionado portátil',
-        ubicacion: 'Bodega',
-        Estado: 'En mantenimiento'
+        nombreActivo: 'Cafetera Oster',
+        ubicación: 'Cocina',
+        estado: 'Activo'
     },
     {
         id: 20,
-        nombreActivo: 'televisor 43"',
-        ubicacion: 'Oficina 4',
-        Estado: 'Activo'
+        nombreActivo: 'Televisor LG 43"',
+        ubicación: 'Recepción',
+        estado: 'Activo'
     }
 ];
